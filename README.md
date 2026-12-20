@@ -1,4 +1,5 @@
-### 官网：qkzm.cc.cd
+### 官网：
+https://qkzm.cc.cd/
 # 多个鼠标（TwoMice）
 
 让多个鼠标在同一台 Windows 上各用各的指针、各点各的窗口，互不干扰。
@@ -179,4 +180,4 @@ TwoMice/
 
 ## 许可
 
-未指定。
+[qkzm.cc.cd/https://qkzm.cc.cd/license](https://qkzm.cc.cd/license)
